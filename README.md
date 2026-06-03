@@ -26,21 +26,21 @@ library instead of forcing new dependencies.
 ### Option A — git clone (universal)
 
 ```bash
-git clone https://github.com/<you>/frontend-enhance.git \
+git clone https://github.com/Mgomezpo/frontend-enhance.git \
   ~/.claude/skills/frontend-enhance
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/<you>/frontend-enhance.git `
+git clone https://github.com/Mgomezpo/frontend-enhance.git `
   "$env:USERPROFILE\.claude\skills\frontend-enhance"
 ```
 
 ### Option B — skills CLI
 
 ```bash
-npx skills add <you>/frontend-enhance
+npx skills add Mgomezpo/frontend-enhance
 ```
 
 Then invoke it in Claude Code with `/frontend-enhance`, or just say *"improve the frontend",
